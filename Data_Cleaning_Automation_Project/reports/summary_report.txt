@@ -1,0 +1,18 @@
+
+DATA CLEANING & REPORTING AUTOMATION
+------------------------------------
+
+Total Records: 5
+
+Total Sales: 33750.0
+
+Average Sales: 6750.0
+
+Highest Sales: 8500.0
+
+Lowest Sales: 5000.0
+
+Cities Present:
+<StringArray>
+['Pune', 'Mumbai']
+Length: 2, dtype: str
